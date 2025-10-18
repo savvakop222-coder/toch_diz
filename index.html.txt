@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>toch_dizain</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Добро пожаловать в toch_dizain</h1>
+    <p>Креативный дизайн для вашего бренда</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Наши услуги</h2>
+      <ul>
+        <li>Логотипы</li>
+        <li>Веб-дизайн</li>
+        <li>Брендинг</li>
+        <li>Иллюстрации</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 toch_dizain. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
